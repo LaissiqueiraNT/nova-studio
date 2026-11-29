@@ -8,8 +8,15 @@ O Nova Studio é uma extensão que transforma a página de nova guia do Google C
 
 Tudo pode ser configurado pelo painel da extensão, sem precisar editar código.
 
+## Prévia
+
+Exemplo real de uma nova guia personalizada com o Nova Studio: wallpaper do Homem-Aranha(gif), relógio e data com efeito de transparência, barra de pesquisa e atalhos para Gmail, Drive e Agenda.
+
+![Exemplo de nova guia personalizada no Nova Studio](assets/nova-studio-preview.jpg)
+
 ## Sumário
 
+- [Prévia](#prévia)
 - [Instalação](#instalação)
 - [Primeiros passos](#primeiros-passos)
 - [Personalização](#personalização)
